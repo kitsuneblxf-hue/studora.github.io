@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101010">
+<title>STUDORA. — Study Smarter. Achieve More.</title>
+<meta name="description" content="Meet the STUDORA Luxe Student Planner: a printable toolkit for weekly planning, assignments, exam revision and study habits.">
+<style>
+:root{--bg:#101010;--panel:#191919;--gold:#d6b46b;--gold2:#f0d99f;--cream:#f7f1e5;--muted:#b8b0a1;--line:#4a402c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:Georgia,'Times New Roman',serif;line-height:1.55}
+a{color:inherit}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+nav{display:flex;align-items:center;justify-content:space-between;padding:24px 0;border-bottom:1px solid #342d20}
+.logo{font-size:27px;letter-spacing:5px;color:var(--gold);font-weight:bold;text-decoration:none}
+nav .links{display:flex;gap:24px;font:13px Arial,sans-serif;color:var(--muted)}nav .links a{text-decoration:none}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center;padding:78px 0 82px}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:3px;color:var(--gold);text-transform:uppercase}
+h1{font-size:clamp(42px,6vw,72px);line-height:1.02;margin:17px 0;color:var(--cream);font-weight:normal}
+h1 em{color:var(--gold);font-style:normal}
+.lead{font:17px/1.7 Arial,sans-serif;color:var(--muted);max-width:560px}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-block;padding:13px 20px;border:1px solid var(--gold);text-decoration:none;font: bold 12px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase}
+.btn.primary{background:var(--gold);color:#17130c}.btn.secondary{color:var(--gold)}
+.book-scene{min-height:430px;display:grid;place-items:center;position:relative;background:radial-gradient(ellipse at center,#3c3020 0%,#171512 50%,#101010 75%);border:1px solid #3a3020;padding:30px}
+.book{width:min(290px,80%);min-height:370px;background:linear-gradient(145deg,#242424,#080808);border:2px solid var(--gold);box-shadow:18px 18px 0 #080808,0 20px 55px #000;transform:rotate(-4deg);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:28px;position:relative}
+.book:before{content:"";position:absolute;inset:10px;border:1px solid #826b3e}
+.book .mark{font-size:42px;color:var(--gold);margin-bottom:16px}
+.book strong{font-size:31px;letter-spacing:4px;color:var(--gold)}
+.book small{font:10px Arial,sans-serif;letter-spacing:3px;color:var(--cream);margin-top:12px}
+.book .motto{font-style:italic;color:var(--gold2);margin-top:48px;font-size:15px}
+section{padding:68px 0;border-top:1px solid #2b261d}
+.section-head{text-align:center;max-width:650px;margin:0 auto 34px}
+h2{font-size:clamp(30px,4vw,43px);font-weight:normal;margin:8px 0 12px}
+.section-head p,.muted{font:15px/1.7 Arial,sans-serif;color:var(--muted)}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.feature{background:var(--panel);border:1px solid #383024;padding:23px;min-height:155px}
+.feature .num{font:11px Arial,sans-serif;color:var(--gold);letter-spacing:2px}
+.feature h3{font-size:21px;font-weight:normal;margin:12px 0 5px}
+.feature p{font:13px/1.6 Arial,sans-serif;color:var(--muted);margin:0}
+.product{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.sheet-stack{display:grid;gap:10px;max-width:440px;margin:auto;width:100%}
+.sheet{background:var(--cream);color:#211d16;padding:20px;border:1px solid var(--gold);box-shadow:8px 8px 0 #292216}
+.sheet:nth-child(2){margin-left:28px}.sheet:nth-child(3){margin-left:56px}
+.sheet b{display:block;font-size:20px;margin-bottom:12px}
+.rule{height:1px;background:#cfc3aa;margin:10px 0}
+.tick{font:12px Arial,sans-serif;color:#514a3e}
+ul{padding-left:20px;color:var(--muted);font:14px/1.9 Arial,sans-serif}
+.note{border-left:2px solid var(--gold);padding:13px 16px;background:#1b1915;color:var(--muted);font:12px/1.6 Arial,sans-serif;margin-top:20px}
+.faq{max-width:760px;margin:auto}.faq details{border-bottom:1px solid #3a3225;padding:17px 0}.faq summary{cursor:pointer;color:var(--gold2);font-size:18px}.faq p{font:14px/1.7 Arial,sans-serif;color:var(--muted)}
+footer{padding:30px 0 45px;border-top:1px solid #2b261d;color:var(--muted);font:12px Arial,sans-serif;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:760px){.hero,.product{grid-template-columns:1fr}.hero{padding:48px 0}.book-scene{min-height:390px}.features{grid-template-columns:1fr}.links{gap:12px!important}nav .links a:nth-child(2){display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="logo" href="#">STUDORA.</a><div class="links"><a href="#inside">WHAT'S INSIDE</a><a href="#about">ABOUT</a><a href="#faq">FAQ</a></div></nav>
+<main>
+<div class="hero">
+ <div>
+  <div class="eyebrow">The Luxe Student Planner</div>
+  <h1>Study with <em>intention.</em><br>Achieve with purpose.</h1>
+  <p class="lead">A clean, printable planning toolkit to help students organise their week, keep assignments in sight and prepare for exams with more confidence.</p>
+  <div class="actions"><a class="btn primary" href="STUDORA_Luxe_Student_Planner.pdf" download>Download planner preview</a><a class="btn secondary" href="#inside">Explore the pages</a></div>
+ </div>
+ <div class="book-scene" aria-label="Illustration of a black and gold STUDORA planner cover">
+  <div class="book"><div class="mark">✦</div><strong>STUDORA.</strong><small>THE LUXE STUDENT PLANNER</small><div class="motto">Plan. Focus. Excel.</div></div>
+ </div>
+</div>
+<section id="inside">
+ <div class="section-head"><div class="eyebrow">Inside the planner</div><h2>Everything in one place.</h2><p>Five focused pages designed to make planning feel simple, not overwhelming.</p></div>
+ <div class="features">
+  <article class="feature"><div class="num">01 / WEEKLY</div><h3>Command Centre</h3><p>Map your priorities and study blocks for the week ahead.</p></article>
+  <article class="feature"><div class="num">02 / DAILY</div><h3>Daily Focus</h3><p>Choose a main priority and organise the day into manageable tasks.</p></article>
+  <article class="feature"><div class="num">03 / TASKS</div><h3>Assignment Register</h3><p>Track subjects, due dates, next actions and task status.</p></article>
+  <article class="feature"><div class="num">04 / EXAMS</div><h3>Revision Map</h3><p>Track topics, practice, review and confidence before exam day.</p></article>
+  <article class="feature"><div class="num">05 / HABITS</div><h3>Consistency Tracker</h3><p>Build a simple record of the habits that support your goals.</p></article>
+  <article class="feature"><div class="num">A4 / PDF</div><h3>Print and reuse</h3><p>Undated A4 pages that you can print again whenever you need a fresh start.</p></article>
+ </div>
+</section>
+<section id="about">
+ <div class="product">
+  <div class="sheet-stack" aria-label="Illustrative planner page previews">
+   <div class="sheet"><b>Weekly Command Centre</b><div class="rule"></div><div class="tick">MON  □ ________________________</div><div class="rule"></div><div class="tick">TUE  □ ________________________</div><div class="rule"></div><div class="tick">WED  □ ________________________</div></div>
+   <div class="sheet"><b>Assignment Register</b><div class="rule"></div><div class="tick">SUBJECT　 TASK　 DUE　 STATUS</div><div class="rule"></div><div class="tick">________________________________</div></div>
+   <div class="sheet"><b>Exam Revision Map</b><div class="rule"></div><div class="tick">TOPIC　 REVISE　 PRACTISE　 REVIEW</div><div class="rule"></div><div class="tick">________________________________</div></div>
+  </div>
+  <div><div class="eyebrow">The STUDORA approach</div><h2>Make room for your goals.</h2><p class="muted">STUDORA is built around a simple idea: when your next step is clear, it is easier to begin. Use the pages in any order and adapt them to your own routine.</p><ul><li>Undated pages — start any time.</li><li>Simple layouts with space to write.</li><li>Designed for printing on A4 paper.</li><li>A planning aid, not a promise of grades or results.</li></ul><div class="note">This is a digital printable PDF. No physical product is shipped. Check your printer settings and print at actual size where possible.</div></div>
+ </div>
+</section>
+<section id="faq">
+ <div class="section-head"><div class="eyebrow">Good to know</div><h2>Frequently asked questions</h2></div>
+ <div class="faq">
+  <details><summary>What do I receive?</summary><p>A five-page A4 PDF planner covering weekly planning, daily focus, assignments, exam revision and habits.</p></details>
+  <details><summary>Is it dated?</summary><p>No. The planner is undated, so you can start whenever you like.</p></details>
+  <details><summary>Can I use it digitally?</summary><p>It is designed as a printable PDF. You may also be able to annotate it in a PDF app that supports writing on documents.</p></details>
+  <details><summary>Can I buy it here?</summary><p>Not yet. STUDORA is preparing its launch. A checkout will be added only after a suitable sales and payment method is confirmed.</p></details>
+ </div>
+</section>
+</main>
+<footer><span>© STUDORA. — Study smarter. Achieve more.</span><span>Independent student-planner concept · Launch preparation</span></footer>
+</div>
+</body></html>
